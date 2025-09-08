@@ -12,18 +12,34 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
-    },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-7979504495463756~2467790082"
+      },
+      "package": "com.sakshi_nandwana2.BLOCKPUZZLE"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-7979504495463756~2467790082"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "2f30dea2-d22f-4d1d-a894-916243f45acd"
+      }
     }
   }
 }
